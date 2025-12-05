@@ -1,0 +1,7 @@
+
+background header: #F5F6F9
+text color: #081035
+button: #6DA975
+
+
+سفرت رو بچین، وسایلش رو داریم!
